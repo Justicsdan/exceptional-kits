@@ -1,4 +1,9 @@
 import type { Metadata } from "next";
+import { Plus_Jakarta_Sans, Barlow_Condensed, Instrument_Serif } from "next/font/google";
+
+const body = Plus_Jakarta_Sans({ subsets: ["latin"], display: "swap", variable: "--nf-body" });
+const display = Barlow_Condensed({ subsets: ["latin"], weight: ["700", "800"], display: "swap", variable: "--nf-display" });
+const editorial = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], display: "swap", variable: "--nf-editorial" });
 import "./globals.css";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 
@@ -25,19 +30,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-GB" className="h-full antialiased">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html lang="en-GB" className={`h-full antialiased ${body.variable} ${display.variable} ${editorial.variable}`}>
       <body className="min-h-full flex flex-col overflow-x-hidden bg-white text-slate-900">
         {children}
               <FloatingWhatsApp />
