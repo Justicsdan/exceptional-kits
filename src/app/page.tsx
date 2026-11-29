@@ -171,7 +171,7 @@ const ROTATING_HERO_SLIDES = [
     src: "/images/plaid-school-pinafore.jpeg",
     fallbackSrc: "/images/review-06-25fc05.jpeg",
     alt: "Tailored school uniform and plaid pinafore kit",
-    objectPosition: "object-center",
+    objectPosition: "object-top",
     ctaHref: "/quote",
     ctaLabel: "Request a Quote",
   },
@@ -339,12 +339,13 @@ export default function HomePage() {
               >
                 Get Custom Quote
               </a>
-              <a
-                href={activeSlide.ctaHref}
+              {activeSlide.ctaHref !== "/quote" && (
+                <a href={activeSlide.ctaHref}
                 className="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white hover:border-[#0B1F4C] text-[#0B1F4C] font-semibold text-base px-6 py-3.5 transition-colors"
               >
-                {activeSlide.ctaLabel}
-              </a>
+                  {activeSlide.ctaLabel}
+                </a>
+              )}
             </div>
 
           </div>
@@ -361,10 +362,7 @@ export default function HomePage() {
                 priority
                 className={`w-full h-full object-cover transition-all duration-500 ${activeSlide.objectPosition}`}
               />
-              <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between gap-3 rounded-2xl bg-slate-950/75 px-4 py-2.5 text-white backdrop-blur-xs">
-                <span className="text-xs font-medium tracking-wide text-slate-200">
-                  {activeSlide.title}
-                </span>
+              <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-center gap-3 rounded-2xl bg-slate-950/75 px-4 py-2.5 text-white backdrop-blur-xs">
                 <div className="flex items-center gap-1.5" role="tablist" aria-label="Hero slides">
                   {ROTATING_HERO_SLIDES.map((slideItem, idx) => {
                     const isCurrent = idx === heroIdx;
@@ -475,10 +473,7 @@ export default function HomePage() {
                     priority
                     className={`w-full h-full object-cover transition-all duration-500 ${activeSlide.objectPosition}`}
                   />
-                  <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between gap-3 rounded-2xl bg-slate-950/75 px-4 py-2.5 text-white backdrop-blur-xs">
-                    <span className="text-xs font-medium tracking-wide text-slate-200">
-                      {activeSlide.title}
-                    </span>
+                  <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-center gap-3 rounded-2xl bg-slate-950/75 px-4 py-2.5 text-white backdrop-blur-xs">
                     <div className="flex items-center gap-1.5" role="tablist" aria-label="Hero slides">
                       {ROTATING_HERO_SLIDES.map((slideItem, idx) => {
                         const isCurrent = idx === heroIdx;
