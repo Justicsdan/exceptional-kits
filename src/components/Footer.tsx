@@ -15,7 +15,7 @@ const SERVICES = [
 ];
 
 const linkClass =
-  "text-slate-100 underline decoration-transparent underline-offset-4 transition-colours hover:text-white hover:decoration-sky-400";
+  "text-slate-100 underline decoration-transparent underline-offset-4 transition-colors hover:text-white hover:decoration-sky-400";
 
 export default function Footer() {
   return (

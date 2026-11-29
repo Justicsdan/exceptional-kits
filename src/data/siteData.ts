@@ -93,7 +93,7 @@ export const CATALOG_ITEMS: ProductItem[] = [
     priceLabel: "Included / Add-On",
     fabricSpec: "Colourfast Madeira/Polyester Embroidery Thread on Twill Backing",
     stitchingSpec: "Merrowed overlock borders, sew-on or hook-and-loop backing, rank bars",
-    description: "Precision chest badges, shoulder flashes, and rank epaulettes digitized directly from your organisation logo.",
+    description: "Precision chest badges, shoulder flashes, and rank epaulettes digitised directly from your organisation logo.",
     image: "/images/review-07-938787.jpeg",
     badge: "Brand Identity",
     minOrder: "10 Pieces",

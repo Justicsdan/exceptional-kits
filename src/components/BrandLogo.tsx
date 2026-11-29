@@ -106,7 +106,7 @@ export default function BrandLogo({
       {showWordmark && (
         <div className="min-w-0 overflow-visible">
           <span
-            className={`block text-xs sm:text-base lg:text-lg font-black tracking-tight leading-tight sm:leading-snug transition-colours duration-300 ${
+            className={`block text-xs sm:text-base lg:text-lg font-black tracking-tight leading-tight sm:leading-snug transition-colors duration-300 ${
               isDark
                 ? "text-white group-hover:text-sky-200"
                 : "text-slate-950 group-hover:text-[#0C2966]"

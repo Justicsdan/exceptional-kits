@@ -24,7 +24,7 @@ const QUANTITY_OPTIONS = [
 ];
 
 const fieldClass =
-  "w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 transition-colours focus:border-[#134E9E] focus:outline-none";
+  "w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-[#134E9E] focus:outline-none";
 
 export default function QuotePage() {
   const [organization, setOrganization] = useState("");
