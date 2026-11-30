@@ -279,7 +279,7 @@ export const WORKSHOP_GALLERY = [
     code: "KIT-32",
     title: "Night Patrol Tactical Gear Set",
     category: "Tactical & Duty Gear",
-    image: "/images/review-24-56ce73.jpeg",
+    image: "/images/security-coverall-front-back.png",
   },
 {
     code: "KIT-33",

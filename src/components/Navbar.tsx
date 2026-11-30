@@ -43,10 +43,10 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 aria-current={active ? "page" : undefined}
-                className={`rounded-full px-4.5 py-2.5 text-sm lg:text-[15px] font-bold whitespace-nowrap ${
+                className={`rounded-full px-5 py-2.5 text-[17px] lg:text-[18px] font-bold whitespace-nowrap transition-colors ${
                   active
-                    ? "ekw-nav-active-3d bg-gradient-to-b from-[#134E9E] to-[#0B1F4C] hover:from-[#1B64C4] hover:to-[#0F3A7D] text-white"
-                    : "ekw-nav-pill-3d border border-slate-200/90 bg-gradient-to-b from-white to-slate-100/90 text-slate-800 hover:border-[#BFD3EE] hover:text-[#134E9E]"
+                    ? "bg-[#0B1F4C] hover:bg-[#134E9E] text-white"
+                    : "border border-slate-200/90 bg-white text-slate-800 hover:border-[#BFD3EE] hover:bg-slate-50 hover:text-[#134E9E]"
                 }`}
               >
                 {link.label}
@@ -58,15 +58,15 @@ export default function Navbar() {
         <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
           <Link
             href="/quote"
-            className="ekw-nav-pill-3d inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-slate-200 bg-gradient-to-b from-white to-slate-100 px-2.5 sm:px-4.5 py-2 sm:py-2.5 text-xs sm:text-sm font-bold text-slate-900 hover:border-[#BFD3EE] hover:text-[#134E9E] whitespace-nowrap"
+            className="ekw-nav-active-3d inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-b from-[#134E9E] to-[#0B1F4C] hover:from-[#1B64C4] hover:to-[#0F3A7D] px-3 sm:px-4.5 py-2 sm:py-2.5 text-xs sm:text-sm font-bold text-white transition-colors whitespace-nowrap"
           >
-            <FileText className="h-4 w-4 text-[#134E9E]" />
+            <FileText className="h-4 w-4 text-white" />
             <span>Get Quote</span>
           </Link>
 
           <a
             href="tel:08032392875"
-            className="ekw-nav-active-3d hidden sm:inline-flex items-center gap-2 rounded-full bg-gradient-to-b from-[#134E9E] to-[#0B1F4C] hover:from-[#1B64C4] hover:to-[#0F3A7D] px-4.5 py-2.5 text-xs sm:text-sm font-bold text-white whitespace-nowrap"
+            className="hidden sm:inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white hover:border-[#BFD3EE] hover:bg-slate-50 px-4.5 py-2.5 text-sm lg:text-[15px] font-bold text-[#0B1F4C] hover:text-[#134E9E] transition-colors whitespace-nowrap"
           >
             <Phone className="h-4 w-4" />
             <span>0803 239 2875</span>
@@ -102,10 +102,10 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   aria-current={active ? "page" : undefined}
-                  className={`rounded-xl px-4 py-3 text-sm font-bold ${
+                  className={`rounded-xl px-4 py-3.5 text-[17px] font-bold transition-colors ${
                     active
-                      ? "ekw-nav-active-3d bg-gradient-to-b from-[#134E9E] to-[#0B1F4C] text-white"
-                      : "ekw-nav-pill-3d border border-slate-200/80 bg-gradient-to-b from-white to-slate-50 text-slate-800 hover:text-[#134E9E]"
+                      ? "bg-[#0B1F4C] hover:bg-[#134E9E] text-white"
+                      : "border border-slate-200/80 bg-white text-slate-800 hover:bg-slate-50 hover:text-[#134E9E]"
                   }`}
                 >
                   {link.label}

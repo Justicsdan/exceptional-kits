@@ -226,17 +226,18 @@ export default function HomePage() {
   }));
 
   const schoolShowcaseItem = {
-    code: "SCH-01",
-    title: "Academy School Uniform Kit",
-    displayTitle: "Academy School Uniform Kit",
-    category: "School & Institutional",
-    image: "/images/review-24-56ce73.jpeg",
+    code: "SEC-COV-01",
+    title: "Security Coverall Front & Back",
+    displayTitle: "Security Coverall Front & Back",
+    category: "Patrol & Tactical",
+    image: "/images/security-coverall-front-back.png",
   };
 
   const peopleItems = [
     schoolShowcaseItem,
     ...normalizedGallery.filter(
       (item) =>
+        item.image !== "/images/security-coverall-front-back.png" &&
         item.image !== "/images/review-24-56ce73.jpeg" &&
         /guard|pair|student|uniform|academy|school|officer|team|person|human/i.test(
           `${item.displayTitle} ${item.category}`
@@ -260,9 +261,31 @@ export default function HomePage() {
     image: "/images/plaid-school-pinafore.jpeg",
   };
 
-  const galleryItems = baseGalleryItems.some((i) => i.image === "/images/plaid-school-pinafore.jpeg")
-    ? baseGalleryItems
-    : [pinaforeEntry, ...baseGalleryItems];
+  const extraStudioItems = [
+    {
+      code: "SEC-SHIRT-01",
+      title: "Grey Security Uniform Shirt",
+      displayTitle: "Grey Security Uniform Shirt",
+      category: "Patrol & Tactical",
+      image: "/images/grey-security-uniform-shirt.png",
+    },
+    {
+      code: "SEC-CAP-01",
+      title: "Black Security Cap with Shield Emblem",
+      displayTitle: "Black Security Cap with Shield Emblem",
+      category: "Cresting & Accessories",
+      image: "/images/black-security-cap.png",
+    },
+  ];
+
+  const mergedBaseItems = [
+    ...extraStudioItems.filter((ex) => !baseGalleryItems.some((b) => b.image === ex.image)),
+    ...baseGalleryItems,
+  ];
+
+  const galleryItems = mergedBaseItems.some((i) => i.image === "/images/plaid-school-pinafore.jpeg")
+    ? mergedBaseItems
+    : [pinaforeEntry, ...mergedBaseItems];
 
   const lookbookBands = [
     {
@@ -506,14 +529,14 @@ export default function HomePage() {
                     href="/sectors"
                     className="group block space-y-4"
                   >
-                    <div className="relative h-[28rem] sm:h-[34rem] overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md hover:shadow-2xl transition-all duration-500">
+                    <div className="relative aspect-[3/4] w-full overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md hover:shadow-2xl transition-all duration-500">
                       <FallbackImage
                         src={person.image}
                         fallbackSrc={FALLBACK_PHOTO}
                         alt={person.displayTitle}
                         fill
-                        sizes="(max-width: 768px) 100vw, 33vw"
-                        className="object-cover group-hover:scale-105 transition-transform duration-700"
+                        sizes="(max-width: 768px) 100vw, 50vw"
+                        className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
                       />
                     </div>
                     <div className="px-1 space-y-1">
@@ -571,7 +594,7 @@ export default function HomePage() {
                           alt={item.displayTitle}
                           fill
                           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                          className="object-cover group-hover:scale-105 transition-transform duration-700"
+                          className="object-contain bg-white p-3 group-hover:scale-105 transition-transform duration-700"
                         />
                       </div>
                       <h3 className="px-1 text-base font-bold text-slate-950">
@@ -633,12 +656,12 @@ export default function HomePage() {
               <div className="lg:col-span-7 grid gap-6 sm:grid-cols-12 items-center">
                 <div className="sm:col-span-7 relative h-[25rem] sm:h-[31rem] overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md">
                   <FallbackImage
-                    src="/images/review-24-56ce73.jpeg"
+                    src="/images/grey-security-uniform-shirt.png"
                     fallbackSrc={FALLBACK_PHOTO}
-                    alt="Academy students in collared shirts, crests, and plaid uniforms"
+                    alt="Grey security uniform shirt with shield crest and shoulder epaulettes"
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 58vw, 42vw"
-                    className="object-cover object-top"
+                    className="object-contain bg-white p-4"
                   />
                 </div>
                 <div className="sm:col-span-5 space-y-6">
@@ -679,7 +702,7 @@ export default function HomePage() {
                 alt="Exceptional Kits workshop"
                 fill
                 sizes="100vw"
-                className="object-cover opacity-55"
+                className="object-contain bg-white p-3 opacity-55"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/60 to-transparent" />
               <div className="absolute inset-0 flex flex-col justify-center px-8 sm:px-14 max-w-2xl space-y-5">
