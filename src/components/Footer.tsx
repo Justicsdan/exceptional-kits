@@ -113,6 +113,15 @@ export default function Footer() {
               <p className="mt-0.5 text-sm text-slate-200">
                 Nigeria · Nationwide dispatch
               </p>
+              <div className="mt-3 overflow-hidden rounded-xl border border-white/15 bg-slate-900">
+                <iframe
+                  title="Exceptional Kits and Wears location in Ipaja, Lagos"
+                  src="https://www.google.com/maps?q=7A+Adeniyi+Ogunsanya,+Ipaja,+Lagos,+Nigeria&output=embed"
+                  className="h-36 w-full border-0"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+              </div>
             </div>
             <p>
               <span className="text-slate-200">Tel / WhatsApp: </span>

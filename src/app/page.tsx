@@ -529,14 +529,14 @@ export default function HomePage() {
                     href="/sectors"
                     className="group block space-y-4"
                   >
-                    <div className="relative aspect-[3/4] w-full overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md hover:shadow-2xl transition-all duration-500">
+                    <div className="relative aspect-[3/4] w-full overflow-hidden rounded-3xl border border-slate-200 bg-white p-3 shadow-md hover:shadow-2xl transition-all duration-500">
                       <FallbackImage
                         src={person.image}
                         fallbackSrc={FALLBACK_PHOTO}
                         alt={person.displayTitle}
                         fill
                         sizes="(max-width: 768px) 100vw, 50vw"
-                        className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                        className="object-contain object-center group-hover:scale-105 transition-transform duration-700"
                       />
                     </div>
                     <div className="px-1 space-y-1">

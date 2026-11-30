@@ -159,7 +159,7 @@ export const WORKSHOP_GALLERY = [
     code: "KIT-08",
     title: "Reflective Duty & Field Vest",
     category: "Tactical & Duty Gear",
-    image: "/images/review-23-cacef7.jpeg",
+    image: "/images/hi-vis-security-vest.png",
   },
 {
     code: "KIT-10",
