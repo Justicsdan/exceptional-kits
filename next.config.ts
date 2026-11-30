@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const cspReportOnly = [
-  "default-src 'self'",
+  "default-src 'self'", "frame-src 'self' https://www.openstreetmap.org https://www.google.com https://*.google.com",
   "base-uri 'self'",
   "form-action 'self'",
   "frame-ancestors 'none'",

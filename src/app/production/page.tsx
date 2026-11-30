@@ -9,12 +9,14 @@ const QC_PILLARS = [
   {
     key: "crest",
     title: "Crest & Badge Finish",
+    wholePhoto: true,
     caption: "Crisp embroidery & emblem alignment",
     image: "/images/review-13-4eb26e.jpeg",
   },
   {
     key: "pack",
     title: "Batch Sizing & Pack",
+    wholePhoto: false,
     caption: "Sorted, pressed & ready for dispatch",
     image: "/images/yellow-cord-white-trim.jpeg",
   },
@@ -121,13 +123,13 @@ export default function ProductionPage() {
                   key={pillar.key}
                   className="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xs transition-all duration-300 hover:shadow-lg"
                 >
-                  <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
+                  <div className="relative h-[30rem] overflow-hidden bg-slate-100">
                     <Image
                       src={pillar.image}
                       alt={pillar.title}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      className={`${pillar.wholePhoto ? "object-contain" : "object-cover"} group-hover:scale-105 transition-transform duration-500`}
                     />
                   </div>
                   <div className="p-6">

@@ -30,8 +30,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-GB" className={`h-full antialiased ${body.variable} ${display.variable} ${editorial.variable}`}>
+    <html lang="en-GB" suppressHydrationWarning className={`h-full antialiased ${body.variable} ${display.variable} ${editorial.variable}`}>
       <body className="min-h-full flex flex-col overflow-x-hidden bg-white text-slate-900">
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem("ekw-theme");var d=t==="dark";var el=document.documentElement;el.classList.toggle("dark",d);el.style.colorScheme=d?"dark":"light";}catch(e){}})();`,
+          }}
+        />
+
         {children}
               <FloatingWhatsApp />
       </body>

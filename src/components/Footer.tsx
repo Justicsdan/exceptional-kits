@@ -116,12 +116,22 @@ export default function Footer() {
               <div className="mt-3 overflow-hidden rounded-xl border border-white/15 bg-slate-900">
                 <iframe
                   title="Exceptional Kits and Wears location in Ipaja, Lagos"
-                  src="https://www.google.com/maps?q=7A+Adeniyi+Ogunsanya,+Ipaja,+Lagos,+Nigeria&output=embed"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=3.280%2C6.600%2C3.304%2C6.624&layer=mapnik&marker=6.612%2C3.292"
                   className="h-36 w-full border-0"
                   loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
                 />
               </div>
+              <p className="mt-1.5 text-[11px] text-slate-300">
+                Map shows general Ipaja area; open Google Maps for exact address routing.
+              </p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=7A+Adeniyi+Ogunsanya%2C+Ipaja%2C+Lagos%2C+Nigeria"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-1 inline-block text-xs font-semibold text-sky-300 underline underline-offset-4 hover:text-white"
+              >
+                Open location in Google Maps
+              </a>
             </div>
             <p>
               <span className="text-slate-200">Tel / WhatsApp: </span>

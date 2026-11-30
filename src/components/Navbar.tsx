@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Phone, FileText, Menu, X } from "lucide-react";
 import BrandLogo from "@/components/BrandLogo";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const NAV_LINKS = [
   { href: "/", label: "Overview" },
@@ -24,7 +25,8 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-40 w-full">
       <div className="ekw-header-card-3d flex h-24 sm:h-28 w-full items-center justify-between gap-2 sm:gap-4 px-4 sm:px-8 backdrop-blur-md">
-        <Link
+        <div className="inline-flex items-center shrink-0"><ThemeToggle /></div>
+            <Link
           href="/"
           className="group min-w-0 flex-1 md:flex-initial transition-transform duration-300 hover:-translate-y-0.5"
         >
@@ -112,6 +114,7 @@ export default function Navbar() {
                 </Link>
               );
             })}
+            <div className="pt-2"><div className="inline-flex items-center shrink-0"><ThemeToggle /></div></div>
           </nav>
 
           <div className="pt-2 border-t border-slate-100">

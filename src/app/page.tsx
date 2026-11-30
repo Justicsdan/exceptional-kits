@@ -665,14 +665,14 @@ export default function HomePage() {
                   />
                 </div>
                 <div className="sm:col-span-5 space-y-6">
-                  <div className="relative h-[15rem] overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
+                  <div className="relative h-[25rem] sm:h-[31rem] overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-md">
                     <FallbackImage
-                      src="/images/review-11-332315.jpeg"
-                      fallbackSrc={FALLBACK_PHOTO}
-                      alt="Academy uniform tailoring and fabric finish"
+                      src="/images/school-children-uniform.jpeg"
+                      fallbackSrc="/images/plaid-school-pinafore.jpeg"
+                      alt="Two students wearing cream crested shirts with burgundy plaid shorts and skirt"
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 42vw, 30vw"
-                      className="object-cover object-center"
+                      className="object-cover object-top"
                     />
                   </div>
                   <div className="rounded-3xl border border-slate-200 bg-[#F8FAFC] p-5 space-y-1.5">
