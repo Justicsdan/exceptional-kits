@@ -208,6 +208,12 @@ export default function QuotePage() {
                   <PhoneCall className="h-4 w-4 text-[#134E9E]" />
                   <span>Call 0803 239 2875</span>
                 </a>
+                <a
+                  href="mailto:sales@ekwkits.com"
+                  className="mt-3 inline-flex w-full items-center justify-center rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+                >
+                  <span>Email sales@ekwkits.com</span>
+                </a>
               </div>
             </div>
 

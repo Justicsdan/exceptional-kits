@@ -17,6 +17,7 @@ export const COMPANY_INFO = {
   shortName: "EKW",
   tagline: "...Quality. Style. Professionalism.",
   phoneDisplay: "0803 239 2875",
+  email: "sales@ekwkits.com",
   phoneRaw: "2348032392875",
   location: "Nigeria • Nationwide Dispatch",
   pillars: ["Uniform Production", "Security Kits", "Branding Services"],
